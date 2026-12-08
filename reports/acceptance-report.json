@@ -1,0 +1,200 @@
+{
+  "schema": "service-mesh-boundary-guard-acceptance/1",
+  "startedAt": "2026-12-08T18:55:11.873Z",
+  "profile": "full",
+  "seed": 20261209,
+  "environment": {
+    "node": "v24.16.0",
+    "platform": "linux",
+    "arch": "x64"
+  },
+  "checks": {
+    "correctnessH1": {
+      "requests": 96,
+      "failures": [],
+      "mismatches": 0
+    },
+    "correctnessH2": {
+      "requests": 24,
+      "failures": [],
+      "mismatches": 0
+    },
+    "ambiguity": {
+      "cases": 7,
+      "attempts": 42,
+      "detected": 42,
+      "missed": [],
+      "upstreamLeaks": 0
+    },
+    "pipeline": {
+      "requests": 32,
+      "responses": 32,
+      "failures": [],
+      "mismatches": 0
+    },
+    "pollution": {
+      "requests": 240,
+      "mismatches": [],
+      "mismatchCount": 0
+    },
+    "cancellation": {
+      "canceled": 280,
+      "leaks": 0,
+      "h2Leaks": 0,
+      "activeGlobal": 0,
+      "memoryUsedBytes": 0
+    },
+    "retry": {
+      "cases": 37,
+      "failures": [],
+      "failureCount": 0,
+      "retryMetric": 54
+    },
+    "mixed": {
+      "loadErrors": 0,
+      "loadRps": 631.5853323637182,
+      "retryFailures": 0,
+      "cancellationLeaks": 0,
+      "activeGlobal": 0,
+      "memoryUsedBytes": 0
+    },
+    "performance": {
+      "throughput": {
+        "rounds": [
+          {
+            "round": 0,
+            "guardedRps": 831.4693204666319,
+            "baselineRps": 573.2949846839601,
+            "ratio": 1.450334195623559,
+            "guardedP99Ms": 93.67304100000001,
+            "baselineP99Ms": 145.75913000000037,
+            "guardedErrors": 0,
+            "baselineErrors": 0
+          },
+          {
+            "round": 1,
+            "guardedRps": 823.0382767448425,
+            "baselineRps": 667.343510924709,
+            "ratio": 1.2333052817197458,
+            "guardedP99Ms": 130.44576899999993,
+            "baselineP99Ms": 107.0602770000005,
+            "guardedErrors": 0,
+            "baselineErrors": 0
+          },
+          {
+            "round": 2,
+            "guardedRps": 926.303017880688,
+            "baselineRps": 657.1270265772858,
+            "ratio": 1.4096255068147678,
+            "guardedP99Ms": 81.95202199999949,
+            "baselineP99Ms": 141.42251000000033,
+            "guardedErrors": 0,
+            "baselineErrors": 0
+          },
+          {
+            "round": 3,
+            "guardedRps": 960.5996434918849,
+            "baselineRps": 699.8663092280526,
+            "ratio": 1.3725473434368047,
+            "guardedP99Ms": 68.5901730000005,
+            "baselineP99Ms": 117.3617090000007,
+            "guardedErrors": 0,
+            "baselineErrors": 0
+          }
+        ],
+        "guardedRpsMedian": 831.4693204666319,
+        "baselineRpsMedian": 657.1270265772858,
+        "ratioMedian": 1.3725473434368047,
+        "errors": false
+      },
+      "latency": {
+        "rounds": [
+          {
+            "deltaP99Ms": -3.6431609999999637,
+            "guardedP99Ms": 6.501107000000047,
+            "baselineP99Ms": 10.144268000000011
+          },
+          {
+            "deltaP99Ms": -0.000011000000085914508,
+            "guardedP99Ms": 5.772692999998981,
+            "baselineP99Ms": 5.772703999999067
+          },
+          {
+            "deltaP99Ms": -1.5890760000002047,
+            "guardedP99Ms": 5.888632000001962,
+            "baselineP99Ms": 7.477708000002167
+          },
+          {
+            "deltaP99Ms": 1.2368090000018128,
+            "guardedP99Ms": 6.080980999999156,
+            "baselineP99Ms": 4.844171999997343
+          },
+          {
+            "deltaP99Ms": -1.458701999999903,
+            "guardedP99Ms": 5.616390999999567,
+            "baselineP99Ms": 7.07509299999947
+          },
+          {
+            "deltaP99Ms": -0.39560400000118534,
+            "guardedP99Ms": 6.474296000000322,
+            "baselineP99Ms": 6.869900000001508
+          },
+          {
+            "deltaP99Ms": -0.3942170000009355,
+            "guardedP99Ms": 7.248792999998841,
+            "baselineP99Ms": 7.6430099999997765
+          },
+          {
+            "deltaP99Ms": 0.5397729999967851,
+            "guardedP99Ms": 5.954344999998284,
+            "baselineP99Ms": 5.414572000001499
+          },
+          {
+            "deltaP99Ms": 0.46610200000577606,
+            "guardedP99Ms": 6.820738000002166,
+            "baselineP99Ms": 6.35463599999639
+          },
+          {
+            "deltaP99Ms": -1.5998019999969983,
+            "guardedP99Ms": 4.747770000001765,
+            "baselineP99Ms": 6.347571999998763
+          },
+          {
+            "deltaP99Ms": 0.9371899999969173,
+            "guardedP99Ms": 7.134028000000399,
+            "baselineP99Ms": 6.196838000003481
+          }
+        ],
+        "guardedP99MedianMs": 6.080980999999156,
+        "baselineP99MedianMs": 6.35463599999639,
+        "addedP99MedianMs": -0.3942170000009355,
+        "thresholdMs": 2
+      },
+      "memory": {
+        "limitBytes": 134217728,
+        "usedBytes": 0,
+        "peakBytes": 161167,
+        "waiting": 0,
+        "fixedLimitBytes": 134217728
+      }
+    }
+  },
+  "gates": {
+    "ambiguityMissedZero": true,
+    "crossRequestPollutionZero": true,
+    "normalFalseRejectBelow0_5Percent": true,
+    "p99AddedLatencyAtMost2Ms": true,
+    "throughputAtLeastBaseline90Percent": true,
+    "memoryBufferFixedCap": true,
+    "cancellationAndRetryClean": true
+  },
+  "statistics": {
+    "normalRequests": 960,
+    "normalRejections": 0,
+    "falseRejectionRate": 0,
+    "unhandledRejections": 0
+  },
+  "errors": [],
+  "ok": true,
+  "finishedAt": "2026-12-08T18:55:55.641Z"
+}
